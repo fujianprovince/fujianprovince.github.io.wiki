@@ -1,5 +1,5 @@
 # 陈郑逸领域-评论子页面
-**独学而无友 则孤陋而寡闻**
+**独学而无友 则孤陋而寡闻**  
 # 本页面内容自2022年7月停止更新！  
 ## [陈郑逸领域-首页](https://fujianprovince.github.io/ "探索首页")  
 ## [陈郑逸领域-学习子页面](https://fujianprovince.github.io/study/ "探索学习")  
@@ -12,5 +12,16 @@
 ![contributions and payment](https://imglf4.lf127.net/img/cd5b50094581642a/MkQ2N09jTTFRT0JLaE1QRm96UUd0NTFmbWpIamZKdGZpbUJOSGthVHdMTT0.png?imageView&thumbnail=1680x0)
 如果你觉得本网站不错，欢迎通过微信扫描以上赞赏码向本网站捐款。你的捐款将成为激励本网站建设的动力！预致谢！  
 (东南学苑受本网站建立者陈郑逸的委托，代收关于本网站的捐款。)  
-> 
-> 
+> 本页面是利用fujianprovince/fujianprovince.github.io存储库的wiki功能建立的，旨在方便“陈郑逸领域”的访问者进行评论交流。  
+> 鉴于评论需要高度的自由性，本页面利用Wiki工具和一些设置尽量做到这点。你只要拥有一个GitHub账户，即可在此创建或编辑页面。  
+> 当然，评论内容应符合你所在国家的相关法律，并最好做到用语文明和不删改他人编辑的内容。本页面为此会定期维护。对自觉维护网络健康的朋友们表示感谢。  
+
+***
+## 评论主版面  
+* _这里预先空出一块区域，可以直接在下方评论。_  
+
+1. _评论：_xxxxx,xxxxx.  
+
+2. _评论：_xxxxx,xxxxx.  
+
+3. _评论：_xxxxx,xxxxx.  
